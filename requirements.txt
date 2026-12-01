@@ -1,0 +1,4 @@
+rhino3dm==8.35.0
+mapbox-earcut==2.1.0
+numpy==2.3.5
+Pillow==13.0.0
